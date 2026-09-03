@@ -35,7 +35,7 @@ export const invoices: Record<string, InvoiceFacts> = {
   harborview: {
     invoiceId: "inv_harborview_3301",
     customerId: "cust_harborview",
-    customerName: "Harborview Clinic",
+    customerName: "Riverside Pediatrics",
     site: "3rd floor clinical suites",
     originalAmountCents: 198_000,
     remainingCents: 198_000,
@@ -63,8 +63,8 @@ export const invoices: Record<string, InvoiceFacts> = {
   lakeside: {
     invoiceId: "inv_lakeside_5502",
     customerId: "cust_lakeside",
-    customerName: "Lakeside Veterinary Admin",
-    site: "Lakeside admin suite restrooms",
+    customerName: "Oak Street Orthodontics",
+    site: "Oak Street clinic restrooms and waiting room",
     originalAmountCents: 64_000,
     remainingCents: 64_000,
     dueDate: "2026-02-08T00:00:00.000Z",

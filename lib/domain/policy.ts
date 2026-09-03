@@ -111,7 +111,7 @@ export const TEMPLATES: Record<CadenceStep["templateId"], (ctx: TemplateCtx) => 
   chronic_reminder_1: (c) =>
     `Harbor & Pine: invoice ${c.invoiceId} for ${c.site} is past due. Remaining balance is ${formatUsd(c.remainingCents)}. Please send payment or tell us if something is wrong with the invoice.`,
   chronic_reminder_2: (c) =>
-    `Harbor & Pine: invoice ${c.invoiceId} still shows a remaining balance of ${formatUsd(c.remainingCents)} for ${c.site}. We have not added fees or changed terms. Please remittance or reply so the owner can review.`,
+    `Harbor & Pine: invoice ${c.invoiceId} still shows a remaining balance of ${formatUsd(c.remainingCents)} for ${c.site}. We have not added fees or changed terms. Please send remittance or reply so the owner can review.`,
 };
 
 export function renderNotice(templateId: CadenceStep["templateId"], remainingCents: number, invoiceId: string, site: string): string {

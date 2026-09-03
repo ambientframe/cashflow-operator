@@ -58,7 +58,7 @@ Harbor & Pine Commercial Cleaning, a B2B janitorial shop. Overdue invoices curre
 
 1. Reliable-but-newly-late (Maple Dental Group)
 2. Chronic lateness (Dockside Warehouse)
-3. Dispute (Harborview Clinic)
+3. Dispute (Riverside Pediatrics)
 4. Partial payment (Eastbay Offices)
 5. Payment arriving during an active sequence (Dockside after a notice)
 6. High-value requiring human review (City Annex Facilities, remaining ≥ $10,000)
