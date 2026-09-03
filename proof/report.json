@@ -1,7 +1,7 @@
 {
   "repo": "cashflow-operator",
-  "generatedAt": "2026-09-03T05:05:19.896Z",
-  "commit": null,
+  "generatedAt": "2026-09-03T05:15:07.880Z",
+  "commit": "f86f1070007c498896ce971a91ceaad91f972d1b",
   "maturity": [
     "fixture-backed",
     "internally tested",
@@ -35,7 +35,7 @@
     "brokenFailedAsIntended": true,
     "restoredExitCode": 0,
     "restoredGreen": true,
-    "brokenStderrTail": " 6 high-value case > requires human review before any send\n   ↓ windows, replay, schema, authority > holds a due send until the next weekday 14:00–22:00 UTC window\n   ↓ windows, replay, schema, authority > duplicate overdue event does not double-send\n   ↓ windows, replay, schema, authority > replay of the event log reproduces state and send keys\n   ↓ windows, replay, schema, authority > schema-invalid model output never becomes an authoritative reply label\n   ↓ windows, replay, schema, authority > strict schema rejects extra fields\n   ↓ windows, replay, schema, authority > low confidence is not authoritative\n   ↓ windows, replay, schema, authority > downstream failure retries once then waits for a human\n   ↓ windows, replay, schema, authority > persisted sends carry required provenance\n   ↓ windows, replay, schema, authority > humans cannot waive a balance\n   ↓ windows, replay, schema, authority > unsupported input is not a silent success\n   ↓ windows, replay, schema, authority > templates never threaten or add fees\n   ↓ windows, replay, schema, authority > human halt blocks further automatic sends\n   ↓ windows, replay, schema, authority > marking a dispute after a notice stops the sequence\n   ↓ windows, replay, schema, authority > Wednesday before 14:00 waits until 14:00 the same day\n\n Test Files  1 failed (1)\n      Tests  1 failed | 20 skipped (21)\n   Start at  22:05:18\n   Duration  239ms (transform 49ms, setup 0ms, collect 66ms, tests 13ms, environment 0ms, prepare 26ms)\n\n"
+    "brokenStderrTail": " 6 high-value case > requires human review before any send\n   ↓ windows, replay, schema, authority > holds a due send until the next weekday 14:00–22:00 UTC window\n   ↓ windows, replay, schema, authority > duplicate overdue event does not double-send\n   ↓ windows, replay, schema, authority > replay of the event log reproduces state and send keys\n   ↓ windows, replay, schema, authority > schema-invalid model output never becomes an authoritative reply label\n   ↓ windows, replay, schema, authority > strict schema rejects extra fields\n   ↓ windows, replay, schema, authority > low confidence is not authoritative\n   ↓ windows, replay, schema, authority > downstream failure retries once then waits for a human\n   ↓ windows, replay, schema, authority > persisted sends carry required provenance\n   ↓ windows, replay, schema, authority > humans cannot waive a balance\n   ↓ windows, replay, schema, authority > unsupported input is not a silent success\n   ↓ windows, replay, schema, authority > templates never threaten or add fees\n   ↓ windows, replay, schema, authority > human halt blocks further automatic sends\n   ↓ windows, replay, schema, authority > marking a dispute after a notice stops the sequence\n   ↓ windows, replay, schema, authority > Wednesday before 14:00 waits until 14:00 the same day\n\n Test Files  1 failed (1)\n      Tests  1 failed | 20 skipped (21)\n   Start at  22:15:06\n   Duration  228ms (transform 47ms, setup 0ms, collect 61ms, tests 13ms, environment 0ms, prepare 25ms)\n\n"
   },
   "screenshots": [
     "desktop-canonical.png",

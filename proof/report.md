@@ -1,7 +1,7 @@
 # Cashflow Operator proof
 
-- Generated: 2026-09-03T05:05:19.896Z
-- Commit: uncommitted
+- Generated: 2026-09-03T05:15:07.880Z
+- Commit: f86f1070007c498896ce971a91ceaad91f972d1b
 - Maturity: fixture-backed + internally tested + browser-verified
 - Provider mode: fixture/local
 - Real-provider eval: NOT RUN
