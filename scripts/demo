@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+if [[ ! -d node_modules ]]; then
+  ./scripts/bootstrap
+fi
+echo "Seeding via API once the server is up is done in the UI (Load seed cases)."
+echo "Starting Cashflow Operator on http://127.0.0.1:3452"
+exec ./node_modules/.bin/next dev --port 3452

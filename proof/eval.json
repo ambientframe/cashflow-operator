@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "name": "reply_classification_goldens",
+    "total": 12,
+    "correct": 12,
+    "errors": []
+  },
+  "policy": {
+    "name": "policy_decision_goldens",
+    "total": 12,
+    "correct": 12,
+    "errors": []
+  },
+  "schemaInvalid": 0
+}
